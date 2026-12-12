@@ -1,0 +1,7 @@
+group,method,alpha,beta,top_k,top_k_mean,top_k_min,top_k_disparity,jains_fairness,gini_inequality
+Polarized Nightlife vs. Cafe,popularity,0.5,0.2,5,3.5,2.0,2.8,0.937,0.136
+Polarized Nightlife vs. Cafe,average,0.5,0.2,5,4.45,3.8,1.2,0.985,0.065
+Polarized Nightlife vs. Cafe,fairness,0.5,0.2,5,4.45,3.8,1.2,0.985,0.065
+Tight Student Budget Squad,popularity,0.5,0.2,5,3.16,2.2,2.2,0.968,0.101
+Tight Student Budget Squad,average,0.5,0.2,5,4.6,4.0,1.0,0.998,0.024
+Tight Student Budget Squad,fairness,0.5,0.2,5,4.6,4.0,1.0,0.998,0.024
